@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DecoFest</string>
+    <string name="app">App</string>
+    <string name="titulo">INGRESO A PLATAFORMA</string>
+    <string name="ti_pt1">Ingresar usuario</string>
+    <string name="ti_p2">Ingresa contraseña</string>
+    <string name="fpassword">¿Olvidaste tu contraseña?</string>
+    <string name="acceder">Acceder</string>
+    <string name="no_account">¿Aún no tienes una cuenta? Registrate</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

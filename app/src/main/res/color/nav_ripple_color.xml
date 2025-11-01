@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#33FFB6C1" android:state_pressed="true"/> <!-- rosado transparente -->
+    <item android:color="@android:color/transparent"/> <!-- sin color al soltar -->
+</selector>

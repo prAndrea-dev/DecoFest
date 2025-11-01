@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+   <ImageView
+       android:id="@+id/ivLogo"
+       android:layout_width="150dp"
+       android:layout_height="110dp"
+       android:src="@drawable/logo"
+       android:layout_centerHorizontal="true"
+       android:layout_marginTop="100dp"/>
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo"
+        android:textSize="17sp"
+        android:textColor="@color/black"
+        android:layout_below="@id/ivLogo"
+        android:layout_centerHorizontal="true"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_below="@id/tvTitulo"
+        android:layout_marginTop="10dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/ti_usuario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp">
+
+                <EditText
+                    android:id="@+id/etEmailLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/ti_pt1"
+                    android:textSize="13dp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/ti_contrasenia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_below="@id/ti_usuario"
+                app:passwordToggleEnabled="true">
+
+                <EditText
+                    android:id="@+id/etContrasenaLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="@string/ti_p2"
+                    android:textSize="13dp"/>
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:id="@+id/tvForgetPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/ti_contrasenia"
+                android:text="@string/fpassword"
+                android:textStyle="italic"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="@android:color/transparent"
+                android:layout_marginTop="10dp"
+                android:gravity="end"/>
+
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_below="@id/tvForgetPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/acceder"
+                android:backgroundTint="#03A9F4"/>
+
+            <TextView
+                android:id="@+id/tvIraRegistro"
+                android:layout_below="@id/btnLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/no_account"
+                android:textColor="#D98307"
+                android:textSize="18sp"
+                android:layout_centerHorizontal="true"
+                android:textStyle="italic"/>
+
+        </RelativeLayout>
+    </ScrollView>
+
+</RelativeLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "578616890997",
+    "project_id": "gestor-decofest",
+    "storage_bucket": "gestor-decofest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:578616890997:android:13837196f8e9bcbd330a3c",
+        "android_client_info": {
+          "package_name": "com.hekadev.decofest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlhAhVmwur5X1lCrexEq3OHzYG-m4kWms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
